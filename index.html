@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edu Learn - Learning Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" type="text/css" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">
+        <span class="logo-text"
+          >Edu <span class="primary-color">Learn</span></span
+        >
+      </div>
+
+      <div class="menubar">
+        <ul class="menu">
+          <li class="menu-items"><a href="#" class="active">Home</a></li>
+          <li class="menu-items"><a href="#products">Courses</a></li>
+          <li class="menu-items"><a href="#">Pricing</a></li>
+          <li class="menu-items"><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-right">
+        <div class="cart">
+          <i class="fas fa-shopping-cart"></i>
+          <div class="number-of-items"><span class="noi">0</span></div>
+        </div>
+
+        <div class="burger">
+          <div class="layer1"></div>
+          <div class="layer2"></div>
+          <div class="layer3"></div>
+        </div>
+      </div>
+    </nav>
+
+    <section class="section1">
+      <div class="banner">
+        <h1>Find Your Favorite Course Here!</h1>
+        <a href="#products">Buy Class</a>
+      </div>
+    </section>
+
+    <section class="section2" id="products">
+      <div class="title">
+        <h1>Course We Offer!</h1>
+      </div>
+      <div class="product"></div>
+    </section>
+
+    <div class="cart-sidebar">
+      <div class="cart-header-actions">
+        <span class="close-cart">
+          <i class="fas fa-times"></i>
+        </span>
+      </div>
+      <h2>Your Cart</h2>
+
+      <div class="cart-content"></div>
+
+      <div class="total-sum">
+        <h1>Your total: $<span class="total-amount">0</span></h1>
+      </div>
+
+      <div class="clear-cart">
+        <button class="btn">Clear Cart</button>
+      </div>
+      <div class="clear-cart">
+        <button class="btn">Proceed to Checkout</button>
+      </div>
+    </div>
+
+    <div class="menu-sidebar">
+      <div class="close-menu">
+        <i class="fas fa-times"></i>
+      </div>
+      <div class="menu-menubar">
+        <div class="menu-list">
+          <div class="menu-list-items"><a href="#">Home</a></div>
+          <div class="menu-list-items"><a href="#products">Categories</a></div>
+          <div class="menu-list-items"><a href="#">Pricings</a></div>
+          <div class="menu-list-items"><a href="#">About us</a></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="overlay none"></div>
+
+    <script type="text/javascript" src="app.js"></script>
+    <script type="text/javascript" src="products.js"></script>
+  </body>
+</html>

@@ -1,0 +1,72 @@
+{
+  "items": [
+    {
+      "sys": { "id": "1" },
+      "fields": {
+        "title": "HTML5 & CSS3 Foundation for Beginner",
+        "price": 49.99,
+        "image": { "fields": { "file": { "url": "images/html-css-img.png" } } }
+      }
+    },
+    {
+      "sys": { "id": "2" },
+      "fields": {
+        "title": "Modern JavaScript (ES6+) Programming",
+        "price": 79.99,
+        "image": {
+          "fields": { "file": { "url": "images/JavaScript-logo.png" } }
+        }
+      }
+    },
+    {
+      "sys": { "id": "3" },
+      "fields": {
+        "title": "Responsive Web Design with Tailwind CSS",
+        "price": 59.99,
+        "image": { "fields": { "file": { "url": "images/tailwindcss.png" } } }
+      }
+    },
+    {
+      "sys": { "id": "4" },
+      "fields": {
+        "title": "Git & GitHub Version Control for Teams",
+        "price": 39.99,
+        "image": { "fields": { "file": { "url": "images/git-github.jpeg" } } }
+      }
+    },
+    {
+      "sys": { "id": "5" },
+      "fields": {
+        "title": "Building Frontend Apps with React.js",
+        "price": 119.99,
+        "image": { "fields": { "file": { "url": "images/fr-react.png" } } }
+      }
+    },
+    {
+      "sys": { "id": "6" },
+      "fields": {
+        "title": "Backend Development with Node.js & Express",
+        "price": 129.99,
+        "image": {
+          "fields": { "file": { "url": "images/node-express-js.png" } }
+        }
+      }
+    },
+    {
+      "sys": { "id": "7" },
+      "fields": {
+        "title": "Database Management with MySQL & PostgreSQL",
+        "price": 89.99,
+        "image": { "fields": { "file": { "url": "images/database.png" } } }
+      }
+    },
+    {
+      "sys": { "id": "8" },
+      "fields": {
+        "title": "Full-Stack Web Development with Next.js",
+        "price": 149.99,
+        "image": { "fields": { "file": { "url": "images/img-web-dev.jpg" } } }
+      }
+    }
+  ]
+}
